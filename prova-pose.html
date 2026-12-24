@@ -1,0 +1,2 @@
+<!doctype html><meta charset="utf-8"><title>Prova pose</title><body style="background:#FFF1D0;font:14px sans-serif;margin:10px"><div id="x" style="display:grid;grid-template-columns:repeat(6,200px);gap:10px"></div>
+<script type="module">import{POSE,disegnaOmino}from"./docs/js/omino.js";for(const n in POSE)for(const t of POSE[n].pose.length>1?[0,2]:[0]){const d=document.createElement("div"),c=document.createElement("canvas");c.width=192;c.height=144;disegnaOmino(c.getContext("2d"),n,n==="quadrupedia"&&t?2:t,4);d.append(n+" "+t,c);x.append(d)}</script>

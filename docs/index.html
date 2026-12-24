@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Candy Fit</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icona-180.png">
+<link rel="icon" href="icona-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Candy Fit">
+<meta name="theme-color" content="#FFF1D0">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<main id="oggi" hidden>
+  <section class="arena">
+    <div class="scheda s1"><h1>Divano</h1><div class="vita"><i id="vita"></i></div><p id="stato"></p></div>
+    <canvas id="divano" class="divano" aria-hidden="true"></canvas>
+    <canvas id="eroe" aria-hidden="true"></canvas>
+    <div class="scheda s2"><h2>Caramella</h2><p id="riuscite"></p></div>
+  </section>
+  <section class="menu">
+    <p id="frase" aria-live="polite"></p>
+    <div id="voci"></div>
+  </section>
+</main>
+
+<main id="seduta" hidden>
+  <header><span id="fase"></span><span id="conto"></span><div class="vita"><i id="avanti"></i></div></header>
+  <section class="palco"><canvas id="omino" aria-hidden="true"></canvas><canvas id="tifo" aria-hidden="true"></canvas><p id="battuta" hidden></p></section>
+  <section class="menu">
+    <p id="arriva"></p><h1 id="nome" aria-live="polite"></h1>
+    <div id="tempo" role="timer"></div>
+    <p id="testo"></p>
+    <div class="tasti"><button id="pausa">Pausa</button><button id="salta">Salta</button><button id="esci">Esci</button></div>
+  </section>
+</main>
+
+<main id="fine" hidden>
+  <section class="arena"><canvas id="vinto" class="divano" aria-hidden="true"></canvas><canvas id="festa" aria-hidden="true"></canvas></section>
+  <section class="menu"><h1 id="titolo"></h1><p id="detto"></p><div id="fatica"></div></section>
+</main>
+
+<main id="diario" hidden>
+  <header><h1>Diario</h1><button data-vai="oggi">Indietro</button></header>
+  <h2>Settimane</h2><div id="settimane"></div>
+  <h2>Accessori</h2><div id="armadio"></div>
+  <h2>Sedute</h2><ul id="elenco"></ul>
+  <h2>Copia dei dati</h2>
+  <p>I dati stanno solo su questo telefono. Se cancelli l'app li perdi: ogni tanto salva una copia.</p>
+  <div class="tasti"><button id="esporta">Esporta</button><button id="importa">Importa</button></div>
+  <input id="file" type="file" accept=".json,application/json" hidden>
+  <p id="esito" role="status"></p>
+</main>
+
+<dialog id="domanda"><p>Se esci adesso, questa seduta non conta.</p><form method="dialog" class="tasti"><button value="no" autofocus>Continuo</button><button value="esci">Esco</button></form></dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
